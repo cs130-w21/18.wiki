@@ -71,16 +71,16 @@ One must log in with their Spotify account before being able to do any of our fu
 
 When one accesses our website for the first time (or from a logged out state in general), the screen will look as below; an empty template of what logged in users can see is viewable to the user (see below).
 
-![Musaic: home page without having logged in with Spotify](https://github.com/cs130-w21/18/tree/master/imgs/home_nologin.png)
+![Musaic: home page without having logged in with Spotify](https://raw.githubusercontent.com/cs130-w21/18/tree/master/imgs/home_nologin.png)
 
 To log in, click the "Log In With Spotify" button in the top right. Note that this action may take up to several actions in order to cause the UI to update - please be patient with us!
 
-![Musaic: home page with log in button being hovered over](https://github.com/cs130-w21/18/tree/master/imgs/home_selectlogin.png)
+![Musaic: home page with log in button being hovered over](https://raw.githubusercontent.com/cs130-w21/18/tree/master/imgs/home_selectlogin.png)
 
 ### Home Page
 Once logged in, you are now able to navigate your home page - this is where you can view your previously created playlists and your personal as well as saved moods. 
 
-![Musaic: home page after having logged in](https://github.com/cs130-w21/18/tree/master/imgs/home_loggedin.png)
+![Musaic: home page after having logged in](https://raw.githubusercontent.com/cs130-w21/18/master/imgs/home_loggedin.png)
 
 On the left you can view your moods. A **mood** is a name that is associated with a series of song parameters (e.g. danceability, energy) that classifies a general type / category of music. Users are able to create their own moods (you can name them anything you'd like!) and generate playlists based on these moods. **Plyalists** are an object inherent to Spotify (they consist of a playlist title, cover, and list of songs). Users can generate playlists based on moods - the song parameters are used to narrow the scope of what's included in the playlist, and then the personal listening history of the user is used to customize the songs recommended in the playlist that is created. 
 
@@ -89,9 +89,9 @@ On the right you can view all the playlists our algorithm has created for you.
 ### Creating Moods
 On the left hand side of the home page under the "Your Moods" section, there is a button before your list of moods that says "+ Create a New Mood". This button takes you to our mood creation page (see below), where you are able to specify the name of your mood as well as the song parameter values you want for this mood. The parameter values are taken in a slider format for ease of use. Click the "Save my Mood" playlist to create this mood and have it saved as one of your moods. To escape the mood creation process, hit the "Back" button for your browser.
 
-![Musaic: mood creation page](https://github.com/cs130-w21/18/tree/master/imgs/home_loggedin.png)
+![Musaic: mood creation page](https://raw.githubusercontent.com/cs130-w21/18/master/imgs/mood_creation.png)
 
 ### Creating Playlists
 Playlists can be generated from moods (either your own or ones others have created). On the left, one can select a mood from "Your Moods" in order and on the right side all playlists the user has generated from this mood previously will be displayed. To create a new playlist from this mood, you can select the mood of interest on the left hand side and click the "+ Create a new playlist from this mood" playlist on the right hand side.
 
-![Musaic: home page: selecting playlist creation button](https://ghiblicollection.com/userFiles/uploads/Hero%20Panel%20Images/Mobile-Hero-1-%C2%A9.jpg)
+![Musaic: home page: selecting playlist creation button](https://raw.githubusercontent.com/cs130-w21/18/master/imgs/new_playlist_selected.png)
