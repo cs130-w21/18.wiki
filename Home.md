@@ -71,11 +71,11 @@ One must log in with their Spotify account before being able to do any of our fu
 
 When one accesses our website for the first time (or from a logged out state in general), the screen will look as below; an empty template of what logged in users can see is viewable to the user (see below).
 
-![Musaic: home page without having logged in with Spotify](https://raw.githubusercontent.com/cs130-w21/18/tree/master/imgs/home_nologin.png)
+![Musaic: home page without having logged in with Spotify](https://raw.githubusercontent.com/cs130-w21/18/master/imgs/home_nologin.png)
 
 To log in, click the "Log In With Spotify" button in the top right. Note that this action may take up to several actions in order to cause the UI to update - please be patient with us!
 
-![Musaic: home page with log in button being hovered over](https://raw.githubusercontent.com/cs130-w21/18/tree/master/imgs/home_selectlogin.png)
+![Musaic: home page with log in button being hovered over](https://raw.githubusercontent.com/cs130-w21/18/master/imgs/home_selectlogin.png)
 
 ### Home Page
 Once logged in, you are now able to navigate your home page - this is where you can view your previously created playlists and your personal as well as saved moods. 
