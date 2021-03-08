@@ -13,6 +13,10 @@ Musaic is a website that allows one to generate custom playlists that align with
 
 ## Deployment
 
+Deployment is done via Travis CI. As mentioned before, builds are not meant to be done manually (in a local environment). Travis CI creates a build and tests it whenever a commit is pushed onto any backend branch. See [the Travis build script](./.travis.yml) for more information on the specification of the test job (under the `jobs` action). 
+
+Whenever a commit is pushed onto be/master (and the testing job succeeds without error) the build is deployed to our Heroku staging dyno. Whenever a **tagged** commit is pushed to the repo (need not be just be/master) that commit is built and deployed to production. So, care must be taken to only tag commits on be/master, to prevent unstaged, untested code from being deployed to production. See [the Travis build script](./.travis.yml) for more information on deployment (under the `deploy` action).
+
 ### Installation
 * First, you will require a local version of our codebase. `git clone` this repository to your local computer.
 * Second, you will need to install the required software packages, languages, frameworks, etc in order to ensure that you can successfully run the code and the tests.
