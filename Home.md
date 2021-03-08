@@ -94,4 +94,4 @@ On the left hand side of the home page under the "Your Moods" section, there is 
 ### Creating Playlists
 Playlists can be generated from moods (either your own or ones others have created). On the left, one can select a mood from "Your Moods" in order and on the right side all playlists the user has generated from this mood previously will be displayed. To create a new playlist from this mood, you can select the mood of interest on the left hand side and click the "+ Create a new playlist from this mood" playlist on the right hand side.
 
-![Musaic: home page: selecting playlist creation button](https://github.com/cs130-w21/18/tree/master/imgs/new_playlist_selected.png)
+![Musaic: home page: selecting playlist creation button](https://ghiblicollection.com/userFiles/uploads/Hero%20Panel%20Images/Mobile-Hero-1-%C2%A9.jpg)
