@@ -11,7 +11,7 @@ Musaic is a website that allows one to generate custom playlists that align with
 * Generate custom playlists through a questionnaire - the playlists will be different per user because the playlist generation process takes into consideration each user's listening history.
 * While creating the aforementioned custom playlists, one is able to also create custom moods that can generate custom playlists for various users.
 
-## Building our app
+## Building The Application
 
 Please note that our app is not meant to be built locally by a user. For the best experience with our app, please visit [our frontend website](https://test-fe-130.herokuapp.com/).
 
@@ -56,18 +56,6 @@ Deployment is done via Travis CI. As mentioned before, builds are not meant to b
 
 Whenever a commit is pushed onto be/master (and the testing job succeeds without error) the build is deployed to our Heroku staging dyno. Whenever a **tagged** commit is pushed to the repo (need not be just be/master) that commit is built and deployed to production. So, care must be taken to only tag commits on be/master, to prevent unstaged, untested code from being deployed to production. See the Travis build script for more information on deployment (under the `deploy` action).
 
-
-### Installation
-* First, you will require a local version of our codebase. `git clone` this repository to your local computer.
-* Second, you will need to install the required software packages, languages, frameworks, etc in order to ensure that you can successfully run the code and the tests.
-  * Python3 must be installed on your local computer. To test whether python3 is installed, you can try typing `python3` into your terminal. If the language is properly installed and accessible on your machine, the terminal will now be ready to receive Python input. If not, there will be an error message (most likely that this command is unrecognized) and you will need to install python3. You can install python3 using [this link](https://www.python.org/downloads/). The team recommends installing Python 3.6 or above and does not guarantee that any Python versions below 3.6 will work smoothly.
-  * One can run `pip install requirements.txt` from the base directory in order to install all required packages at the acceptable versions.
-
-
-### Deployment
-* deployment
-* more deployment
-
 ## Usage
 Don't feel like deploying our code yourself? That's okay, dear reader - you can check out the final version of Musaic at [this link!](https://test-fe-130.herokuapp.com/)
 
@@ -80,3 +68,30 @@ This section of the documentation will go over the various steps the user can ta
 
 ### Logging In
 One must log in with their Spotify account before being able to do any of our functionality. This is necessary so that we can customize the playlists we generated based on what *you* like. Don't worry; we don't believe in selling data. (Plus, Google already knows everything about you so why would they pay us money to affirm what they're already aware of?)
+
+When one accesses our website for the first time (or from a logged out state in general), the screen will look as below; an empty template of what logged in users can see is viewable to the user (see below).
+
+![Musaic: home page without having logged in with Spotify](https://github.com/cs130-w21/18/tree/master/imgs/home_nologin.png)
+
+To log in, click the "Log In With Spotify" button in the top right. Note that this action may take up to several actions in order to cause the UI to update - please be patient with us!
+
+![Musaic: home page with log in button being hovered over](https://github.com/cs130-w21/18/tree/master/imgs/home_selectlogin.png)
+
+### Home Page
+Once logged in, you are now able to navigate your home page - this is where you can view your previously created playlists and your personal as well as saved moods. 
+
+![Musaic: home page after having logged in](https://github.com/cs130-w21/18/tree/master/imgs/home_loggedin.png)
+
+On the left you can view your moods. A **mood** is a name that is associated with a series of song parameters (e.g. danceability, energy) that classifies a general type / category of music. Users are able to create their own moods (you can name them anything you'd like!) and generate playlists based on these moods. **Plyalists** are an object inherent to Spotify (they consist of a playlist title, cover, and list of songs). Users can generate playlists based on moods - the song parameters are used to narrow the scope of what's included in the playlist, and then the personal listening history of the user is used to customize the songs recommended in the playlist that is created. 
+
+On the right you can view all the playlists our algorithm has created for you.
+
+### Creating Moods
+On the left hand side of the home page under the "Your Moods" section, there is a button before your list of moods that says "+ Create a New Mood". This button takes you to our mood creation page (see below), where you are able to specify the name of your mood as well as the song parameter values you want for this mood. The parameter values are taken in a slider format for ease of use. Click the "Save my Mood" playlist to create this mood and have it saved as one of your moods. To escape the mood creation process, hit the "Back" button for your browser.
+
+![Musaic: mood creation page](https://github.com/cs130-w21/18/tree/master/imgs/home_loggedin.png)
+
+### Creating Playlists
+Playlists can be generated from moods (either your own or ones others have created). On the left, one can select a mood from "Your Moods" in order and on the right side all playlists the user has generated from this mood previously will be displayed. To create a new playlist from this mood, you can select the mood of interest on the left hand side and click the "+ Create a new playlist from this mood" playlist on the right hand side.
+
+![Musaic: home page: selecting playlist creation button](https://github.com/cs130-w21/18/tree/master/imgs/new_playlist_selected.png)
