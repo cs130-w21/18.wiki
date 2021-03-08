@@ -11,7 +11,8 @@ Musaic is a website that allows one to generate custom playlists that align with
 * Generate custom playlists through a questionnaire - the playlists will be different per user because the playlist generation process takes into consideration each user's listening history.
 * While creating the aforementioned custom playlists, one is able to also create custom moods that can generate custom playlists for various users.
 
-## Building The Application (Backend)
+## Backend
+### Building The Application
 
 Please note that our app is not meant to be built locally by a user. For the best experience with our app, please visit [our frontend website](https://test-fe-130.herokuapp.com/).
 
@@ -36,7 +37,7 @@ Finally, you can run `gunicorn main:app` which will launch our backend applicati
 
 Note that the backend app will not work when run locally like this. For one, certain sensitive information stored in environment variables is only available on our Heroku dynos. It is not good practice to disclose such information (client IDs and secrets for Spotify, for example). Therefore, we have not exposed this data anywhere on our repo.
 
-## Triggering test suite (Backend)
+### Triggering test suite
 
 To trigger the test suite, run:
 
@@ -50,11 +51,52 @@ Testing is performed via `pytest`.
 
 Triggering a test is a safe operation. It can be done locally by anyone. Any changes to the app state are only made to the staging database, and so production remains unaffected. The tests do not cover API endpoints that require Spotify authentication. Obtaining a Spotify access token requires manually logging in to Spotify. We have decided, therefore, to cover this aspect of our codebase through manual integration tests instead of automated unit tests.
 
-## Deployment (Backend)
+### Deployment
 
 Deployment is done via Travis CI. As mentioned before, builds are not meant to be done manually (in a local environment). Travis CI creates a build and tests it whenever a commit is pushed onto any backend branch. See the Travis build script for more information on the specification of the test job (under the `jobs` action). 
 
 Whenever a commit is pushed onto be/master (and the testing job succeeds without error) the build is deployed to our Heroku staging dyno. Whenever a **tagged** commit is pushed to the repo (need not be just be/master) that commit is built and deployed to production. So, care must be taken to only tag commits on be/master, to prevent unstaged, untested code from being deployed to production. See the Travis build script for more information on deployment (under the `deploy` action).
+
+## Front End
+
+### Getting Started for Developers
+
+To run the app locally, first make sure Node.js and npm are installed. Run `npm install` to install all the dependencies.
+Then run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result. Pages auto-update as you edit the files.
+
+### Documentation
+
+To view Musaic Front-End Documentation, refer to the following:
+
+- [Front-End Documentation](https://github.com/cs130-w21/18/tree/fe/master/docs) - learn more about Musaic's API
+- To generate Front-End Documentation yourself after git cloning from branch fe/master, run `npm run docs`
+
+The Musaic User Manual is accessible [here](https://github.com/cs130-w21/18/wiki)
+
+### About Next.js
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+### CI/CD
+
+Musaic is automatically deployed to https://test-fe-130.herokuapp.com every time a commit is pushed to the branch fe/master that builds
+successfully and passes our automated tests. Any push to GitHub will trigger the Travis CI script, found in .travis.yml, which builds the production version of the app and runs all Jest tests.
+
+To manually trigger a build of the production version locally, you can use `npm run build`. To manually run the tests, use
+`npm run test`.
+
+You can manually trigger a build of the production frontend app and run our unit tests by visiting https://travis-ci.com/github/cs130-w21/18, selecting the most recent build of the branch fe/master, and clicking "Restart build."
 
 ## Usage
 Don't feel like deploying our code yourself? That's okay, dear reader - you can check out the final version of Musaic at [this link!](https://test-fe-130.herokuapp.com/)
