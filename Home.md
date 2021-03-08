@@ -45,7 +45,7 @@ To trigger the test suite, run:
 ./test.sh
 ```
 
-from the project root directory (after having be/master checked out). This performs many of the steps outlined above. The server is terminated, however, after testing completes. Any installed dependencies are also deleted to reduce clutter. 
+from the project root directory (after having be/master checked out). This performs many of the steps outlined above. Any installed dependencies are also deleted to reduce clutter. 
 
 Testing is performed via `pytest`. 
 
