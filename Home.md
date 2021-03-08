@@ -11,7 +11,7 @@ Musaic is a website that allows one to generate custom playlists that align with
 * Generate custom playlists through a questionnaire - the playlists will be different per user because the playlist generation process takes into consideration each user's listening history.
 * While creating the aforementioned custom playlists, one is able to also create custom moods that can generate custom playlists for various users.
 
-## Building The Application
+## Building The Application (Backend)
 
 Please note that our app is not meant to be built locally by a user. For the best experience with our app, please visit [our frontend website](https://test-fe-130.herokuapp.com/).
 
@@ -36,7 +36,7 @@ Finally, you can run `gunicorn main:app` which will launch our backend applicati
 
 Note that the backend app will not work when run locally like this. For one, certain sensitive information stored in environment variables is only available on our Heroku dynos. It is not good practice to disclose such information (client IDs and secrets for Spotify, for example). Therefore, we have not exposed this data anywhere on our repo.
 
-## Triggering test suite
+## Triggering test suite (Backend)
 
 To trigger the test suite, run:
 
@@ -44,13 +44,13 @@ To trigger the test suite, run:
 ./test.sh
 ```
 
-from the project root directory. This performs many of the steps outlined above. The server is terminated, however, after testing completes. Any installed dependencies are also deleted to reduce clutter. 
+from the project root directory (after having be/master checked out). This performs many of the steps outlined above. The server is terminated, however, after testing completes. Any installed dependencies are also deleted to reduce clutter. 
 
 Testing is performed via `pytest`. 
 
 Triggering a test is a safe operation. It can be done locally by anyone. Any changes to the app state are only made to the staging database, and so production remains unaffected. The tests do not cover API endpoints that require Spotify authentication. Obtaining a Spotify access token requires manually logging in to Spotify. We have decided, therefore, to cover this aspect of our codebase through manual integration tests instead of automated unit tests.
 
-## Deployment
+## Deployment (Backend)
 
 Deployment is done via Travis CI. As mentioned before, builds are not meant to be done manually (in a local environment). Travis CI creates a build and tests it whenever a commit is pushed onto any backend branch. See the Travis build script for more information on the specification of the test job (under the `jobs` action). 
 
