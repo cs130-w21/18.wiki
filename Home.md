@@ -12,6 +12,8 @@ Musaic is a website that allows one to generate custom playlists that align with
 * While creating the aforementioned custom playlists, one is able to also create custom moods that can generate custom playlists for various users.
 
 ## Backend
+be/master acts as the master branch for backend. Please check this branch out before following along.
+
 ### Building The Application
 
 Please note that our app is not meant to be built locally by a user. For the best experience with our app, please visit [our frontend website](https://test-fe-130.herokuapp.com/).
@@ -58,6 +60,7 @@ Deployment is done via Travis CI. As mentioned before, builds are not meant to b
 Whenever a commit is pushed onto be/master (and the testing job succeeds without error) the build is deployed to our Heroku staging dyno. Whenever a **tagged** commit is pushed to the repo (need not be just be/master) that commit is built and deployed to production. So, care must be taken to only tag commits on be/master, to prevent unstaged, untested code from being deployed to production. See the Travis build script for more information on deployment (under the `deploy` action).
 
 ## Front End
+fe/master acts as the master branch for frontend. Please check this branch out before following along.
 
 ### Getting Started for Developers
 
